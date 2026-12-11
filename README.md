@@ -38,7 +38,7 @@ Findings are rated **HIGH**, **MEDIUM**, **LOW** or **OK**, most come with a sug
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/<your-username>/DigitalFootprint-Defender.git
+git clone https://github.com/whoami592/DigitalFootprint-Defender.git
 cd DigitalFootprint-Defender
 
 # Optional: enables photo GPS checks
